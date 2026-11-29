@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     container: madflojo/ubuntu-build
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
     # Using this instead of actions/setup-go to get around an issue with act
     - name: Install Go
       run: |
@@ -53,7 +53,7 @@ jobs:
           - 9042
           - 9160
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
     # Using this instead of actions/setup-go to get around an issue with act
     - name: Install Go
       run: |
@@ -99,7 +99,7 @@ jobs:
           # Match the passwordless Redis service on this CI job's network.
           ALLOW_EMPTY_PASSWORD: 'yes'
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
     # Using this instead of actions/setup-go to get around an issue with act
     - name: Install Go
       run: |
@@ -127,7 +127,7 @@ jobs:
           - 8222
 
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
     # Using this instead of actions/setup-go to get around an issue with act
     - name: Install Go
       run: |
@@ -143,7 +143,7 @@ jobs:
     runs-on: ubuntu-latest
     container: madflojo/ubuntu-build
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
     # Using this instead of actions/setup-go to get around an issue with act
     - name: Install Go
       run: |
@@ -159,7 +159,7 @@ jobs:
     runs-on: ubuntu-latest
     container: madflojo/ubuntu-build
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
     # Using this instead of actions/setup-go to get around an issue with act
     - name: Install Go
       run: |
@@ -175,7 +175,7 @@ jobs:
     runs-on: ubuntu-latest
     container: madflojo/ubuntu-build
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
     # Using this instead of actions/setup-go to get around an issue with act
     - name: Install Go
       run: |
@@ -234,7 +234,7 @@ jobs:
           ALLOW_EMPTY_PASSWORD: 'yes'
 
     steps:
-    - uses: actions/checkout@v6
+    - uses: actions/checkout@v7
     # Using this instead of actions/setup-go to get around an issue with act
     - name: Install Go
       run: |
