@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.5](https://github.com/tarmac-project/hord/compare/drivers/redis/v0.6.4...drivers/redis/v0.6.5) (2026-11-30)
+
+
+### Miscellaneous Chores
+
+* **drivers/redis:** bump github.com/gomodule/redigo in /drivers/redis ([#71](https://github.com/tarmac-project/hord/issues/71)) ([155b997](https://github.com/tarmac-project/hord/commit/155b9974ee25f15e40ec707c7522b6a67f97bf27))
+* **drivers/redis:** bump github.com/tarmac-project/hord ([#52](https://github.com/tarmac-project/hord/issues/52)) ([e61f8ae](https://github.com/tarmac-project/hord/commit/e61f8aeb1ef6dd924d6108b726824f8adb8162cb))
+
 ## [0.6.4](https://github.com/tarmac-project/hord/compare/drivers/redis-v0.6.3...drivers/redis/v0.6.4) (2025-05-11)
 
 
