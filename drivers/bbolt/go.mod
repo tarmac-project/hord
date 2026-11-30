@@ -1,10 +1,10 @@
 module github.com/tarmac-project/hord/drivers/bbolt
 
-go 1.23.0
+go 1.25.0
 
 require (
 	github.com/tarmac-project/hord v0.8.2
-	go.etcd.io/bbolt v1.4.3
+	go.etcd.io/bbolt v1.5.0
 )
 
-require golang.org/x/sys v0.31.0 // indirect
+require golang.org/x/sys v0.45.0 // indirect
