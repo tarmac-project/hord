@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.5](https://github.com/tarmac-project/hord/compare/drivers/mock/v0.6.4...drivers/mock/v0.6.5) (2026-11-30)
+
+
+### Miscellaneous Chores
+
+* **drivers/mock:** bump github.com/tarmac-project/hord ([#54](https://github.com/tarmac-project/hord/issues/54)) ([a2f40a7](https://github.com/tarmac-project/hord/commit/a2f40a79fbc4c761ce47e9ebf05a173793274888))
+
 ## [0.6.4](https://github.com/tarmac-project/hord/compare/drivers/mock-v0.6.3...drivers/mock/v0.6.4) (2025-05-11)
 
 
