@@ -5,7 +5,7 @@ The NATS driver allows interacting with the NATS key-value store, which is a dis
 
 	import (
 	    "github.com/tarmac-project/hord"
-	    "github.com/tarmac-project/hord/nats"
+	    "github.com/tarmac-project/hord/drivers/nats"
 	)
 
 # Connecting to the Database

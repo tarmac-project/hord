@@ -5,7 +5,7 @@ BoltDB is an embedded key-value database that persists data on disk. To use this
 
 	import (
 	    "github.com/tarmac-project/hord"
-	    "github.com/tarmac-project/hord/bbolt"
+	    "github.com/tarmac-project/hord/drivers/bbolt"
 	)
 
 # Connecting to the Database

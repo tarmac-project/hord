@@ -5,7 +5,7 @@ The Hashmap driver is a simple, in-memory key-value store that stores data in a 
 
 	import (
 	    "github.com/tarmac-project/hord"
-	    "github.com/tarmac-project/hord/hashmap"
+	    "github.com/tarmac-project/hord/drivers/hashmap"
 	)
 
 # Connecting to the Database
