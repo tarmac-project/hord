@@ -19,7 +19,7 @@ For example, to use the Redis driver:
 
 	import (
 	    "github.com/tarmac-project/hord"
-	    "github.com/tarmac-project/hord/redis"
+	    "github.com/tarmac-project/hord/drivers/redis"
 	)
 
 	func main() {

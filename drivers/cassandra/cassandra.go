@@ -5,7 +5,7 @@ Cassandra is a highly scalable, distributed database designed to handle large am
 
 	import (
 	    "github.com/tarmac-project/hord"
-	    "github.com/tarmac-project/hord/cassandra"
+	    "github.com/tarmac-project/hord/drivers/cassandra"
 	)
 
 # Connecting to the Database
