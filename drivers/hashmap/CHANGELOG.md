@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.8.2](https://github.com/tarmac-project/hord/compare/drivers/hashmap/v0.8.1...drivers/hashmap/v0.8.2) (2026-12-05)
+
+
+### Documentation
+
+* **hord:** correct driver imports - Documentation Hunter ([#96](https://github.com/tarmac-project/hord/issues/96)) ([ef1066e](https://github.com/tarmac-project/hord/commit/ef1066e0ae42a609c3c8e650d4be35a1451cd1ca))
+
+
+### Miscellaneous Chores
+
+* **drivers/hashmap:** bump github.com/tarmac-project/hord ([#53](https://github.com/tarmac-project/hord/issues/53)) ([b634713](https://github.com/tarmac-project/hord/commit/b634713cc428ddd9cf1642ddeeaf68c85d78e438))
+
 ## [0.8.1](https://github.com/tarmac-project/hord/compare/drivers/hashmap-v0.8.0...drivers/hashmap/v0.8.1) (2025-05-11)
 
 

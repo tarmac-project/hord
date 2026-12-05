@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.8.2](https://github.com/tarmac-project/hord/compare/drivers/bbolt/v0.8.1...drivers/bbolt/v0.8.2) (2026-12-05)
+
+
+### Documentation
+
+* **hord:** correct driver imports - Documentation Hunter ([#96](https://github.com/tarmac-project/hord/issues/96)) ([ef1066e](https://github.com/tarmac-project/hord/commit/ef1066e0ae42a609c3c8e650d4be35a1451cd1ca))
+
+
+### Miscellaneous Chores
+
+* **drivers/bbolt:** bump github.com/tarmac-project/hord ([#56](https://github.com/tarmac-project/hord/issues/56)) ([23c4f3f](https://github.com/tarmac-project/hord/commit/23c4f3fa8692207d6e54a41e559b2829e2de215e))
+* **drivers/bbolt:** bump go.etcd.io/bbolt from 1.4.3 to 1.5.0 in /drivers/bbolt ([0893b57](https://github.com/tarmac-project/hord/commit/0893b57a9191200821ff2c914000e698b439a405))
+* **drivers/bbolt:** bump go.etcd.io/bbolt in /drivers/bbolt ([#62](https://github.com/tarmac-project/hord/issues/62)) ([6dc77f3](https://github.com/tarmac-project/hord/commit/6dc77f373904ce572c9bde531f8e9fcc22e8cdb6))
+* **drivers/bbolt:** bump go.etcd.io/bbolt in /drivers/bbolt ([#63](https://github.com/tarmac-project/hord/issues/63)) ([73d092c](https://github.com/tarmac-project/hord/commit/73d092c190cf8cbddad052464e23e53ea96cb32b))
+* **drivers/bbolt:** bump go.etcd.io/bbolt in /drivers/bbolt ([#67](https://github.com/tarmac-project/hord/issues/67)) ([077d5d5](https://github.com/tarmac-project/hord/commit/077d5d55bbaea42685d464199948521c4a1affcb))
+
 ## [0.8.1](https://github.com/tarmac-project/hord/compare/drivers/bbolt-v0.8.0...drivers/bbolt/v0.8.1) (2025-05-11)
 
 
