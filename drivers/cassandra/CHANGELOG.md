@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.8.2](https://github.com/tarmac-project/hord/compare/drivers/cassandra/v0.8.1...drivers/cassandra/v0.8.2) (2026-12-05)
+
+
+### Documentation
+
+* **hord:** correct driver imports - Documentation Hunter ([#96](https://github.com/tarmac-project/hord/issues/96)) ([ef1066e](https://github.com/tarmac-project/hord/commit/ef1066e0ae42a609c3c8e650d4be35a1451cd1ca))
+
+
+### Miscellaneous Chores
+
+* **drivers/cassandra:** bump github.com/tarmac-project/hord ([#55](https://github.com/tarmac-project/hord/issues/55)) ([68deaf0](https://github.com/tarmac-project/hord/commit/68deaf0b8138345fa696378834280463ecbb50ec))
+
 ## [0.8.1](https://github.com/tarmac-project/hord/compare/drivers/cassandra-v0.8.0...drivers/cassandra/v0.8.1) (2025-05-11)
 
 
