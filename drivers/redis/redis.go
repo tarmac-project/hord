@@ -5,7 +5,7 @@ Redis is an open-source, in-memory data structure store that can be used as a da
 
 	import (
 	    "github.com/tarmac-project/hord"
-	    "github.com/tarmac-project/hord/redis"
+	    "github.com/tarmac-project/hord/drivers/redis"
 	)
 
 # Connecting to the Database
