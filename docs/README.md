@@ -100,7 +100,7 @@ Refer to the `hord.Database` interface documentation for a complete list of avai
 ## Contributing
 Thank you for your interest in helping develop Hord. The time, skills, and perspectives you contribute to this project are valued.
 
-Please reference our [Contributing Guide](CONTRIBUTING.md) for details.
+Please reference our [Contributing Guide](../CONTRIBUTING.md) for details.
 
 ## License
 [Apache License 2.0](https://choosealicense.com/licenses/apache-2.0/)
